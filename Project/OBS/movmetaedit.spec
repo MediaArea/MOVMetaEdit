@@ -14,7 +14,7 @@ Group:			Productivity/Multimedia/Other
 License:		MIT
 URL:			http://mediainfo.sourceforge.net/
 Packager:		Jerome Martinez <info@mediaarea.net>
-Source0:		movmetaedit_%{version}-1.tar.gz
+Source0:		movmetaedit_%{version}.tar.xz
 Prefix:		%{_prefix}
 BuildRoot:		%{_tmppath}/%{name}-%{version}-%{release}-root
 BuildRequires:  libzen-devel
@@ -184,5 +184,3 @@ install -m 644 Project/Qt/movmetaedit-gui.metainfo.xml %{buildroot}%{_datadir}/m
 %endif
 
 %changelog
-* Sun Jan 01 2017 Jerome Martinez <info@mediaarea.net> - 25.09-0
-- See History.txt for more info and real dates

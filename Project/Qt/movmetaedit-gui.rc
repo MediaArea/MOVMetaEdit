@@ -19,12 +19,12 @@ BEGIN
         BEGIN
             VALUE "CompanyName", "MediaArea.net"
             VALUE "FileDescription", "MOV MetaEdit"
-            VALUE "FileVersion", "17.10.1.0"
+            VALUE "FileVersion", "25.09.0.0"
             VALUE "InternalName", "MOV MetaEdit - GUI"
             VALUE "LegalCopyright", "MediaArea.net"
             VALUE "OriginalFilename", "MOV MetaEdit.exe"
             VALUE "ProductName", "MOV MetaEdit"
-            VALUE "ProductVersion", "17.10.1.0"
+            VALUE "ProductVersion", "25.09.0.0"
         END
     END
     BLOCK "VarFileInfo"

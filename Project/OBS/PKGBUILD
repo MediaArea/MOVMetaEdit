@@ -7,8 +7,8 @@ pkgrel=1
 pkgdesc="(To be filled)"
 url="http://mediaarea.net"
 license=('MIT')
-source=(${pkgname}_${pkgver}-1.tar.gz)
-md5sums=('00000000000000000000000000000000')
+source=(${pkgname}_${pkgver}.tar.xz)
+sha256sums=('SKIP')
 arch=('i686' 'x86_64')
 makedepends=('qt5-base' 'qt5-tools' 'ca-certificates' 'libzen')
 
